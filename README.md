@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+I'm Czarks, a **hands-on senior analytics and data governance professional** who likes turning messy data into models people can use and trust. My recent work is in **SQL Server**, building layered warehouses (Bronze/Silver/Gold), star schemas, and analytical queries, all documented for **both technical and non-technical readers**.
+
+My repositories include an [end-to-end data warehouse](https://github.com/czarks-dataworks/sql-data-warehouse-project) and [an exploratory analysis and advanced analytics project](https://github.com/czarks-dataworks/sql-data-analytics-project), with business findings written alongside the code. They build on a course dataset, which I extended with my own **data quality rules** and **documentation**. Next on my roadmap are **Tableau**, **cloud warehouses**, **Python**, and **dbt**.
+
+I have spent years in the banking industry, covering **complaints analytics, operational risk, data governance, and compliance** as a senior analytics manager. Before that, I served in government, managing the implementation of a financial program for public school teachers, and worked in branch banking as a marketing officer for loans. Across all of it, my work reached customers directly and shaped tangible outcomes, which is why I care about **data quality**, **clear definitions**, and **insights** that inform real business decisions. I'm open to remote and hybrid data roles, so feel free to reach out and explore the repos below.
+
 <!--
 **czarks-dataworks/czarks-dataworks** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
